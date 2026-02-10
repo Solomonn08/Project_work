@@ -1,0 +1,10 @@
+{
+    "diabetes": "Diabetes is a group of metabolic disorders characterized by a high blood sugar level over a prolonged period of time.",
+    "gingivitis": "Gingivitis is a non-destructive disease that causes inflammation of the gums. It is the most common form of periodontal disease.",
+    "cavity": "Permanently damaged areas in the hard surface of your teeth.",
+    "asthma": "Asthma is a common long-term inflammatory disease of the airways. It is characterized by variable and recurring symptoms and reduced lung function. Symptoms include episodes of wheezing, coughing, chest tightness, and shortness of breath. A sudden worsening of asthma symptoms sometimes called an 'asthma attack' or an 'asthma exacerbation' can occur when allergens, pollen, dust, or other particles, are inhaled into the lungs, causing the bronchioles to constrict and produce mucus, which then restricts oxygen flow to the alveoli. These may occur a few times a day or a few times per week. Depending on the person, asthma symptoms may become worse at night or with exercise.",
+    "influenza": "A viral infection that attacks your respiratory system.",
+    "scoliosis": "A sideways curvature of the spine often diagnosed in adolescents.",
+    "migraine": "A headache that can cause severe throbbing pain or pulsing.",
+    "flu": "Influenza, commonly known as the flu, is an infectious disease caused by influenza viruses. Symptoms range from mild to severe and often include fever, runny nose, sore throat, muscle pain, headache, coughing, and fatigue. These symptoms begin one to four days after exposure to the virus and last for about two to eight days. Diarrhea and vomiting can occur, particularly in children. Influenza may progress to pneumonia from the virus or a subsequent bacterial infection. Other complications include acute respiratory distress syndrome, meningitis, encephalitis, and worsening of pre-existing health problems such as asthma and cardiovascular disease."
+}
